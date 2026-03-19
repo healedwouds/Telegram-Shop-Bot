@@ -118,6 +118,8 @@
 
 <div align="center">
 
+**Author:** [@ketyl](https://t.me/ketyl)
+
 Made with ❤️ for the Telegram community.
 
 </div>
